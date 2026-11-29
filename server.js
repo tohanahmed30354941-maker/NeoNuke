@@ -13,6 +13,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.use(session({
+  name: "neonuke.sid",
   secret: process.env.SESSION_SECRET || "development-secret-change-this",
   resave: false,
   saveUninitialized: false,
@@ -24,10 +25,23 @@ app.use(session({
   }
 }));
 
+// Discord OAuth2 Routes
+app.use("/auth", require("./src/dashboard/routes/auth"));
+
+// Dashboard files
 app.use(express.static(path.join(__dirname, "public")));
 
-app.get("/", (req, res) => {
-  res.send("NeoNuke Dashboard is running!");
+app.get("/api/me", (req, res) => {
+  if (!req.session.user) {
+    return res.status(401).json({
+      loggedIn: false
+    });
+  }
+
+  res.json({
+    loggedIn: true,
+    user: req.session.user
+  });
 });
 
 app.get("/health", (req, res) => {
