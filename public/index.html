@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoNuke | Discord Administration</title>
+  <meta name="description" content="NeoNuke - Advanced Discord Server Administration Dashboard">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #090b14;
+      color: white;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #25283b;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #8b5cf6;
+    }
+
+    .login {
+      background: #5865f2;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 110px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 70px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #8b5cf6;
+    }
+
+    .hero p {
+      color: #a5a8bb;
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto 35px;
+      line-height: 1.7;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 8% 80px;
+    }
+
+    .feature {
+      background: #151827;
+      border: 1px solid #292d43;
+      padding: 30px;
+      border-radius: 15px;
+      width: 260px;
+    }
+
+    .feature h2 {
+      color: #a78bfa;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .feature p {
+      color: #a5a8bb;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #777b91;
+      border-top: 1px solid #25283b;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NeoNuke</div>
+    <a class="login" href="/auth/discord">Login with Discord</a>
+  </header>
+
+  <section class="hero">
+    <h1>Manage Your <span>Discord</span> Server</h1>
+
+    <p>
+      Welcome to NeoNuke. An advanced Discord
+      administration dashboard to manage your
+      servers securely and easily.
+    </p>
+
+    <a class="login" href="/auth/discord">
+      Get Started
+    </a>
+  </section>
+
+  <section class="features">
+
+    <div class="feature">
+      <h2>Server Management</h2>
+      <p>Manage your Discord servers from one dashboard.</p>
+    </div>
+
+    <div class="feature">
+      <h2>Moderation Tools</h2>
+      <p>Manage bans, kicks and timeouts with permission checks.</p>
+    </div>
+
+    <div class="feature">
+      <h2>Security</h2>
+      <p>Secure administration with Discord authentication.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 NeoNuke. All rights reserved.
+  </footer>
+
+</body>
+</html>
